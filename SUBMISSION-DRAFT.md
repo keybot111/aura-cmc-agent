@@ -1,14 +1,8 @@
 # Draf Submisi DoraHacks — AURA (Build with CMC)
 
-**Status draf — BELUM di-submit. Repo GitHub sedang dibuat via browser; API key belum ada; isi link begitu langkah user selesai.**
+**Status draf — BELUM di-submit. Repo SUDAH ADA dan terisi (29 Nov 2026 ~02:09 WIB). API key belum ada.**
 
-## Data submisi
-
-- **Hackathon:** Build with CMC: API Hackathon (Plushie)
-- **Track:** AI Agents and Automation (Track 1)
-- **Nama proyek:** AURA — AI Market Briefing Agent
-- **Deadline:** 10 Des 2026 07:00 WIB (9 Des 23:59 UTC)
-- **Repo:** (isi setelah repo `aura-cmc-agent` jadi dan diisi)
+- **Repo:** https://github.com/keybot111/aura-cmc-agent — commit `d56ebb44` (36 file: agent, MCP, tes, docs, briefing; video mp4 + frame PNG/segmen tidak ikut push karena GitHub push hanya teks — video submisi tetap via YouTube/Loom)
 - **Demo video:** wajib (YouTube/Loom; mp4 di repo ini hanya sumber)
 - **GitHub Pages:** (aktif setelah repo dibuat — briefing harian di `public/`)
 - **Post X:** (dibuat setelah submisi — link + video + #BuildwithCMC)
@@ -33,7 +27,7 @@ Jujur soal API: endpoint keyless kadang flaky (500/429 lalu 200 setelah backoff)
 
 - [ ] Akun API CoinMarketCap dibuat user (key via jalur aman, bukan chat)
 - [ ] Daftar hackathon di DoraHacks dengan email akun CMC (upgrade tier Startup)
-- [ ] Repo `aura-cmc-agent` dibuat user, kode di-push, GitHub Pages aktif
+- [ ] Repo `aura-cmc-agent` dibuat, kode di-push, GitHub Pages aktif — REPO SELESAI 29 Nov 02:09 WIB (commit `d56ebb44`); Pages + sinkron briefing harian masih harus diatur
 - [ ] Uji endpoint ber-key sekali (quotes/latest, trending, map) begitu key ada
 - [ ] User review draf ini
 - [ ] Setelah submit: post X (link submisi + video demo + #BuildwithCMC), kirim URL post-nya
