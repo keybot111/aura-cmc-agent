@@ -1,0 +1,319 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T00:51:04.371Z",
+  "keyMode": "keyless",
+  "creditsUsed": 3,
+  "dataAsOf": {
+    "listings": "2026-11-28T00:51:01.825Z",
+    "fearGreed": "2026-11-28T00:51:04.656Z",
+    "globalMetrics": "2026-11-28T00:51:05.128Z"
+  },
+  "stale": {
+    "listings": false,
+    "fearGreed": false,
+    "globalMetrics": false
+  },
+  "sources": [
+    "GET /v1/cryptocurrency/listings/latest (keyless, verified live)",
+    "GET /v3/fear-and-greed/latest (keyless, verified live)",
+    "GET /v1/global-metrics/quotes/latest (keyed; keyless flaky)"
+  ],
+  "errors": [],
+  "fearGreed": {
+    "value": 10,
+    "classification": "Extreme fear",
+    "updateTime": "2026-11-28T00:38:10.020Z"
+  },
+  "global": {
+    "totalMarketCap": 2058627290666.822,
+    "totalMarketCapChange24h": -0.86335229,
+    "totalVolume24h": 72533496969.39,
+    "btcDominance": 58.534725617024,
+    "ethDominance": 9.871474453368,
+    "activeCryptocurrencies": 7825
+  },
+  "snapshot": {
+    "btc": {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "price": 59875.989562813804,
+      "change24h": -1.201219833012,
+      "change7d": 1.488078547118,
+      "marketCap": 1204580667325.471,
+      "volume24h": 31954110978.787323
+    },
+    "eth": {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "price": 1661.4947025642982,
+      "change24h": -2.081522709202,
+      "change7d": 2.326931954812,
+      "marketCap": 203128772108.36478,
+      "volume24h": 11725980670.525312
+    },
+    "totalMcapTopN": 2036259289963.0637,
+    "coinsCounted": 100
+  },
+  "derivedBtcDominance": null,
+  "movers": {
+    "gainers": [
+      {
+        "symbol": "SKY",
+        "name": "Sky",
+        "price": 0.052591987979523726,
+        "change24h": 12.808921211065,
+        "change7d": 18.930553899246,
+        "volume24h": 70354109.60329987,
+        "marketCap": 1224182097.2694824
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "price": 2.6720719676852784,
+        "change24h": 7.268651561336,
+        "change7d": 15.54299008581,
+        "volume24h": 40929247.66248642,
+        "marketCap": 668017991.9213196
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "price": 736.5525195652398,
+        "change24h": 5.81763686456,
+        "change7d": -2.27759841218,
+        "volume24h": 920863204.5696918,
+        "marketCap": 12511347820.42005
+      },
+      {
+        "symbol": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "price": 0.12641094419512072,
+        "change24h": 4.874040813437,
+        "change7d": 11.893609491425,
+        "volume24h": 173537131.00808883,
+        "marketCap": 313503115.81283826
+      },
+      {
+        "symbol": "RENDER",
+        "name": "Render",
+        "price": 1.3862450083096374,
+        "change24h": 4.222926232175,
+        "change7d": 8.616239642541,
+        "volume24h": 28399484.759568267,
+        "marketCap": 771961266.9578109
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "price": 0.035001220002645723,
+        "change24h": -17.200633446973,
+        "change7d": -20.24315793906,
+        "volume24h": 96894595.65334782,
+        "marketCap": 1108234139.0979934
+      },
+      {
+        "symbol": "XMR",
+        "name": "Monero",
+        "price": 405.6389676398952,
+        "change24h": -12.322519779496,
+        "change7d": -10.864234980232,
+        "volume24h": 142532261.72873423,
+        "marketCap": 7640897845.699852
+      },
+      {
+        "symbol": "FF",
+        "name": "Falcon Finance",
+        "price": 0.09679901760404305,
+        "change24h": -5.818348439005,
+        "change7d": -5.096528991571,
+        "volume24h": 7196601.688135688,
+        "marketCap": 343260071.76278263
+      },
+      {
+        "symbol": "ZRO",
+        "name": "LayerZero",
+        "price": 1.0898601096912086,
+        "change24h": -4.441391272158,
+        "change7d": -4.638627099925,
+        "volume24h": 56796968.06850099,
+        "marketCap": 851453210.6962568
+      },
+      {
+        "symbol": "STABLE",
+        "name": "Stable",
+        "price": 0.02456049810390231,
+        "change24h": -3.816495596955,
+        "change7d": 8.716563974785,
+        "volume24h": 11148523.022176329,
+        "marketCap": 442088965.8702416
+      }
+    ]
+  },
+  "breadth": {
+    "advancers": 59,
+    "decliners": 41,
+    "unchanged": 0,
+    "counted": 100,
+    "breadthRatio": 0.59,
+    "verdict": "mixed"
+  },
+  "divergence": {
+    "label": "panic selling",
+    "note": "Extreme fear and falling prices agree — the market is selling into fear."
+  },
+  "momentum": [
+    {
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "price": 3.8619521463553643,
+      "change30d": 273.567143705857
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "price": 0.10377074565088656,
+      "change30d": -49.954985701306
+    },
+    {
+      "symbol": "CRV",
+      "name": "Curve DAO Token",
+      "price": 0.17785766865120065,
+      "change30d": -46.960363045674
+    },
+    {
+      "symbol": "AERO",
+      "name": "Aero",
+      "price": 0.38852475547003285,
+      "change30d": -43.906121369272
+    },
+    {
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "price": 0.004465459479329648,
+      "change30d": -43.804786527803
+    },
+    {
+      "symbol": "APT",
+      "name": "Aptos",
+      "price": 0.3924898010298622,
+      "change30d": -43.746484884809
+    },
+    {
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "price": 0.24601144375930992,
+      "change30d": -43.518543927002
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "price": 736.5525195652398,
+      "change30d": -43.398589104745
+    },
+    {
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "price": 0.002600087903429761,
+      "change30d": -42.42786092146
+    },
+    {
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "price": 0.5319590902662085,
+      "change30d": -41.795292559993
+    },
+    {
+      "symbol": "TIA",
+      "name": "Celestia",
+      "price": 0.3424467238809496,
+      "change30d": -37.399971038032
+    },
+    {
+      "symbol": "ETHFI",
+      "name": "ether.fi",
+      "price": 0.4338858817529347,
+      "change30d": -36.620893986571
+    },
+    {
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "price": 3.0116977313188036,
+      "change30d": -35.770488027192
+    },
+    {
+      "symbol": "ZRO",
+      "name": "LayerZero",
+      "price": 1.0898601096912086,
+      "change30d": -35.433564688265
+    },
+    {
+      "symbol": "PYTH",
+      "name": "Pyth Network",
+      "price": 0.04838702048868537,
+      "change30d": -34.789528263931
+    },
+    {
+      "symbol": "DOT",
+      "name": "Polkadot",
+      "price": 0.6662225476379452,
+      "change30d": -33.953111013647
+    },
+    {
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "price": 4.849319288209521,
+      "change30d": -33.374570531502
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum",
+      "price": 0.11466545192521556,
+      "change30d": -33.119169046647
+    },
+    {
+      "symbol": "DASH",
+      "name": "Dash",
+      "price": 35.67826605381431,
+      "change30d": -32.865643065543
+    },
+    {
+      "symbol": "WLFI",
+      "name": "World Liberty Financial",
+      "price": 0.035001220002645723,
+      "change30d": -32.685941812609
+    },
+    {
+      "symbol": "PI",
+      "name": "Pi",
+      "price": 0.051745439346689716,
+      "change30d": -32.467253018439
+    },
+    {
+      "symbol": "XMR",
+      "name": "Monero",
+      "price": 405.6389676398952,
+      "change30d": -31.961322025812
+    },
+    {
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.2874212848540788,
+      "change30d": -31.509451374043
+    },
+    {
+      "symbol": "FET",
+      "name": "Artificial Superintelligence Alliance",
+      "price": 0.12641094419512072,
+      "change30d": -31.264258191606
+    },
+    {
+      "symbol": "GT",
+      "name": "GateToken",
+      "price": 6.8515553994481975,
+      "change30d": -30.170692310933
+    }
+  ],
+  "trending": null
+}

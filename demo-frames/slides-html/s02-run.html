@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1280px; height:720px; background:#0b1220; color:#e6edf3;
+    font-family:'Noto Sans','DejaVu Sans',sans-serif; padding:56px 80px; }
+  h2 { font-size:40px; margin-bottom:26px; }
+  h2 .accent { color:#38bdf8; }
+  .term { background:#0f172a; border:1px solid #1e293b; border-radius:12px;
+    padding:28px 32px; font-family:'DejaVu Sans Mono',monospace; font-size:23px; line-height:1.75; }
+  .cmd { color:#7dd3fc; }
+  .ok { color:#4ade80; }
+  .dim { color:#94a3b8; }
+  .note { margin-top:24px; font-size:22px; color:#cbd5e1; line-height:1.5; }
+  .note b { color:#fff; }
+</style></head><body>
+  <h2>One command <span class="accent">a day</span></h2>
+  <div class="term"><span class="cmd">$ node --test test/signals.test.mjs test/cmc.test.mjs</span><br><span class="ok">tests 15 · pass 15 · fail 0</span><br><span class="cmd">$ node src/agent.mjs run</span><br>Briefing 2026-11-28 written to public/<br>&nbsp;&nbsp;BTC $59,669.69 (-1.44% 24h)<br>&nbsp;&nbsp;Breadth: 52 up / 48 down (mixed)<br>&nbsp;&nbsp;Fear &amp; Greed: 9 Extreme fear — divergence: panic selling<br>&nbsp;&nbsp;Mode: keyless, credits used: 3</div>
+  <div class="note">Output: <b>public/briefing-2026-11-28.{md, json, html}</b> — a static site, ready for GitHub Pages. No server, no database, no cost.</div>
+</body></html>

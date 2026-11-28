@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1280px; height:720px; background:#0b1220; color:#e6edf3;
+    font-family:'Noto Sans','DejaVu Sans',sans-serif; padding:48px 80px; }
+  h2 { font-size:38px; margin-bottom:20px; }
+  h2 .accent { color:#38bdf8; }
+  .term { background:#0f172a; border:1px solid #1e293b; border-radius:12px;
+    padding:24px 30px; font-family:'DejaVu Sans Mono',monospace; font-size:20px; line-height:1.65; }
+  .cmd { color:#7dd3fc; }
+  .ok { color:#4ade80; }
+  .res { color:#cbd5e1; }
+  .foot { margin-top:18px; font-size:22px; color:#cbd5e1; }
+  .foot b { color:#4ade80; }
+</style></head><body>
+  <h2>The same data, <span class="accent">as MCP tools</span></h2>
+  <div class="term"><span class="cmd">$ node scripts/mcp-smoke-test.mjs</span> <span class="dim"># spawns the real server over stdio</span><br><span class="ok">PASS</span> <span class="res">initialize returns serverInfo — aura-cmc-agent 1.0.0</span><br><span class="ok">PASS</span> <span class="res">tools/list returns 5 tools</span><br><span class="ok">PASS</span> <span class="res">get_fear_greed → 9 Extreme fear</span><br><span class="ok">PASS</span> <span class="res">get_top_movers → 5 gainers + 5 losers, gainers[0] = SKY</span><br><span class="ok">PASS</span> <span class="res">get_quote BTC → $59,698.39 (live)</span><br><span class="ok">PASS</span> <span class="res">get_global_metrics → total mcap $2.05T</span><br><span class="ok">PASS</span> <span class="res">get_briefing → daily briefing markdown (2,448 chars)</span><br><span class="ok">PASS</span> <span class="res">unknown tool → clean isError, not a crash</span></div>
+  <div class="foot"><b>14/14 checks pass · EXIT=0</b> &nbsp;·&nbsp; Any LLM can ask the market directly: “What is the Fear &amp; Greed index right now?”</div>
+</body></html>

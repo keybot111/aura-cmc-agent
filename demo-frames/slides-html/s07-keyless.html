@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1280px; height:720px; background:#0b1220; color:#e6edf3;
+    font-family:'Noto Sans','DejaVu Sans',sans-serif; padding:52px 80px; }
+  h2 { font-size:38px; margin-bottom:22px; }
+  h2 .accent { color:#38bdf8; }
+  .row { display:flex; gap:24px; }
+  .card { flex:1; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:22px 26px; }
+  .card h3 { font-size:22px; color:#38bdf8; margin-bottom:12px; }
+  .card p { font-size:20px; line-height:1.55; color:#cbd5e1; }
+  .card p b { color:#fff; }
+  .warn { margin-top:22px; background:#1c1917; border:1px solid #78350f; border-radius:12px;
+    padding:20px 26px; font-size:20px; line-height:1.55; color:#fde68a; }
+  .warn b { color:#fff; }
+</style></head><body>
+  <h2>Keyless first — <span class="accent">no API key needed for the core</span></h2>
+  <div class="row">
+    <div class="card"><h3>Core · keyless ✅</h3><p><b>listings/latest</b> — top-100, movers, breadth<br><b>fear-and-greed v3</b> — daily sentiment<br>Verified live · <b>3 credits per run</b></p></div>
+    <div class="card"><h3>With a key · depth only</h3><p><b>quotes/latest</b> — any-symbol quotes<br><b>trending/token</b> — community trends (0 credits)<br><b>map</b> — symbol → CMC id (0 credits)</p></div>
+    <div class="card"><h3>Budget</h3><p><b>~3–4 credits a day ≈ 120/month</b><br>0.8% of the free Basic tier<br>(15,000 credits/month)</p></div>
+  </div>
+  <div class="warn"><b>Honest friction:</b> the shared keyless pool is flaky — the same call returned 200, then 429, then 500 within minutes. AURA answers with exponential-backoff retries (2s → 40s, 6 tries), a 24-hour cache fallback, and graceful degradation: a partial briefing beats a crashed run.</div>
+</body></html>
