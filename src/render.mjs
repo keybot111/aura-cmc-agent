@@ -103,7 +103,7 @@ export function renderMarkdown(b) {
   lines.push(`- Listings (top ${b.snapshot.coinsCounted}): ${b.dataAsOf.listings ?? 'missing'}${b.stale.listings ? ' (cached)' : ''}`);
   lines.push(`- Fear & Greed: ${b.dataAsOf.fearGreed ?? 'missing'}${b.stale.fearGreed ? ' (cached)' : ''}`);
   lines.push(`- Global metrics: ${b.dataAsOf.globalMetrics ?? 'missing'}${b.stale.globalMetrics ? ' (cached)' : ''}`);
-  lines.push(`- Keyed endpoints (quotes, trending): ${b.keyMode === 'keyed' ? 'live' : 'skipped — no CMC_API_KEY set'}`);
+  lines.push(`- Keyed endpoints (quotes, trending): ${b.keyMode === 'keyed' ? (b.trending ? 'live' : 'quotes live, trending not on this plan') : 'skipped — no CMC_API_KEY set'}`);
   lines.push('');
   lines.push('## Sources');
   lines.push('');
@@ -201,7 +201,7 @@ ${trendingSection}
 <li>Listings (top ${b.snapshot.coinsCounted}): ${b.dataAsOf.listings ?? 'missing'}${b.stale.listings ? ' (cached)' : ''}</li>
 <li>Fear &amp; Greed: ${b.dataAsOf.fearGreed ?? 'missing'}${b.stale.fearGreed ? ' (cached)' : ''}</li>
 <li>Global metrics: ${b.dataAsOf.globalMetrics ?? 'missing'}${b.stale.globalMetrics ? ' (cached)' : ''}</li>
-<li>Keyed endpoints (quotes, trending): ${b.keyMode === 'keyed' ? 'live' : 'skipped — no CMC_API_KEY set'}</li>
+<li>Keyed endpoints (quotes, trending): ${b.keyMode === 'keyed' ? (b.trending ? 'live' : 'quotes live, trending not on this plan') : 'skipped — no CMC_API_KEY set'}</li>
 </ul>
 </section>
 <section><h2>Sources</h2>

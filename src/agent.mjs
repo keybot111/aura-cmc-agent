@@ -185,7 +185,7 @@ export async function buildBriefing({ client, date = utcDate(), fromFixtures = f
       'GET /v1/cryptocurrency/listings/latest (keyless, verified live)',
       'GET /v3/fear-and-greed/latest (keyless, verified live)',
       'GET /v1/global-metrics/quotes/latest (keyed; keyless flaky)',
-      ...(client.hasKey ? ['GET /v1/community/trending/token (keyed, 0 credits)'] : []),
+      ...(trending ? ['GET /v1/community/trending/token (keyed)'] : []),
     ],
     errors,
     fearGreed: fg

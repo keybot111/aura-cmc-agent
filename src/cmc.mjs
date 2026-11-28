@@ -9,8 +9,12 @@
 //     HTTP 500 INTERNAL_SERVER_ERROR within minutes. Every call therefore
 //     retries with exponential backoff and the agent falls back to cache.
 //   * KEYED API: https://pro-api.coinmarketcap.com (X-CMC_PRO_API_KEY).
-//     Required for quotes/latest (403 without a key, verified) and the
-//     0-credit endpoints (map, community trending). The key is read ONLY
+//     Required for quotes/latest (403 without a key, verified) and map
+//     (0 credits, verified live on the Basic plan 2026-11-29). Community
+//     trending is NOT on the Basic plan: it returns HTTP 403 error 1006
+//     ("Your API Key subscription plan doesn't support this endpoint"),
+//     verified live 2026-11-29; the agent catches that failure and the
+//     briefing continues without a trending section. The key is read ONLY
 //     from the CMC_API_KEY environment variable; it is never logged and
 //     never written to disk by this module.
 
@@ -175,7 +179,9 @@ export class CmcClient {
     );
   }
 
-  // Trending tokens from the community. 0 credits.
+  // Trending tokens from the community. 0 credits, but NOT on the Basic
+  // plan: live 2026-11-29 it returns HTTP 403 error 1006. The agent
+  // catches that failure; the briefing continues without trending.
   async trendingToken() {
     if (!this.hasKey) throw new KeyRequiredError('/v1/community/trending/token');
     return this.get('/v1/community/trending/token', { keyed: true });

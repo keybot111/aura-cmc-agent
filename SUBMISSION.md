@@ -13,7 +13,7 @@
 | `GET /v3/fear-and-greed/latest` | keyless ✅ | 1 | `src/cmc.mjs` → `fearGreed()` |
 | `GET /v1/global-metrics/quotes/latest` | key (keyless flaky) | 1 | `src/cmc.mjs` → `globalMetrics()` |
 | `GET /v1/cryptocurrency/quotes/latest` | **key required** | 1 per 250 | `src/cmc.mjs` → `quotesLatest()`; MCP `get_quote` |
-| `GET /v1/community/trending/token` | key, **0 credits** | 0 | `src/cmc.mjs` → `trendingToken()` |
+| `GET /v1/community/trending/token` | key, **not on Basic plan (403/1006 live)** | 0 | `src/cmc.mjs` → `trendingToken()`; agent degrades gracefully |
 | `GET /v1/cryptocurrency/map` | key, **0 credits** | 0 | `src/cmc.mjs` → `mapSymbols()` |
 
 **Credit budget per daily run:** ~3–4 credits (~120/month) — 0.8% of the free Basic tier.
@@ -65,7 +65,7 @@ const movers = topMovers(listings.data, 5);
 ## 3. What the API made possible
 
 - **Keyless prototyping with zero signup:** the whole core (top-100 listings + Fear & Greed) works with no account and no key, so the agent could be built and demoed before any registration.
-- **Free 0-credit endpoints:** `map` and `community/trending` cost nothing, which makes symbol resolution and trending cheap to call on every run.
+- **Free 0-credit endpoint:** `map` costs nothing, which makes symbol resolution cheap to call on every run. Community trending is 0 credits on paid plans but is NOT included in the free Basic plan (verified live 2026-11-29: HTTP 403 error 1006), so the agent treats it as optional and the briefing continues without it.
 - **One credit per 250 results:** a 100-coin daily briefing costs ~3–4 credits total — the free tier is effectively unlimited for this use case.
 - **The official MCP server** (`https://mcp.coinmarketcap.com/mcp`, 12 tools) exists alongside the REST API; AURA's own MCP server complements it with briefing-aware tools (`get_briefing`, `get_top_movers` with breadth).
 
@@ -77,6 +77,7 @@ const movers = topMovers(listings.data, 5);
 4. **Inconsistent `error_code` types.** `listings/latest` returns `error_code` as a **number** (`0`); `fear-and-greed` v3 returns it as a **string** (`"0"`). A strict `=== 0` check misreads a successful v3 response as a failure — this actually broke our first live run (fixed in `src/cmc.mjs`, regression-tested in `test/cmc.test.mjs`).
 5. **The sandbox API is unreachable from our environment** (`sandbox-api.coinmarketcap.com` → connection failure). We did not rely on it; all verification used the live public API.
 6. **Keyless rate pool is shared per IP.** A 429 can appear even on the first call of the day if the egress IP is busy — the agent's ~40s worst-case run time is dominated by backoff waits, not computation.
+7. **Community trending is not on the free plan.** `trending/token` returns **HTTP 403, error 1006 "Your API Key subscription plan doesn't support this endpoint"** on the Basic plan (verified live 2026-11-29), even though the endpoint costs 0 credits. Design consequence: the agent treats trending as optional — the call is wrapped in try/catch, the failure is recorded in the briefing's `errors` list, and the briefing renders without a trending section.
 
 ## 5. Track fit
 

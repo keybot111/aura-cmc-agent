@@ -82,7 +82,7 @@ Demo run complete. Outputs in public/
 
 ## 9. What was NOT verified (needs the user / later)
 
-- **Keyed endpoints** (`quotes/latest`, `trending/token`, `map`) — no API key exists yet, so the keyed paths are covered only by stubbed unit tests, not by a live call. First live keyed call should be run the moment the user provides a key (via env, never in chat).
+- **Keyed endpoints — VERIFIED LIVE 2026-11-29** via the `custom.coinmarketcap` connector helper (`~/workspace/custom-connectors/custom.coinmarketcap/bin/cmc_api.py`; the key never leaves the connector): `key/info` → Basic plan, 15,000 credits/month, 0 used; `quotes/latest` BTC/ETH/BNB → BTC $59,248.54 (−0.94%), ETH $1,644.43 (−1.35%), BNB $550.23 (−0.55%), 1 credit; `map` → BTC id 1, ETH id 1027, BNB id 1839, 0 credits; `trending/token` → HTTP 403 error 1006, "Your API Key subscription plan doesn't support this endpoint" — the Basic plan does not include community trending. The agent catches that failure and the briefing continues without trending (code fixed 2026-11-29: `src/cmc.mjs` comment, `src/agent.mjs` sources list, `src/render.mjs` keyed line; unit tests 15/15 still pass). One honest limit remains: the agent's own Node keyed code path is still covered only by stubbed unit tests — no live keyed agent run yet, because the key lives only in the connector and is never placed in `CMC_API_KEY` env.
 - **GitHub Pages deployment** — no repo exists yet, so the Pages URL is not live.
 - **Demo video** — not recorded (needs a screen recording of the demo script + an MCP client session).
 - **Track weightings** — the "Tracks" tab on the DoraHacks page was not re-read; the 30/25/20/15/10 split in the brief is assumed from the main tab.
