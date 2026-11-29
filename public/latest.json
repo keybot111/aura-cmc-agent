@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T19:55:28.531Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T00:52:29.946Z",
   "keyMode": "keyless",
-  "creditsUsed": 3,
+  "creditsUsed": 2,
   "dataAsOf": {
     "listings": "2026-11-28T19:55:28.303Z",
-    "fearGreed": "2026-11-28T19:55:28.926Z",
-    "globalMetrics": "2026-11-28T19:55:29.371Z"
+    "fearGreed": "2026-11-29T00:52:11.819Z",
+    "globalMetrics": "2026-11-29T00:52:30.669Z"
   },
   "stale": {
-    "listings": false,
+    "listings": true,
     "fearGreed": false,
     "globalMetrics": false
   },
@@ -22,14 +22,14 @@
   "fearGreed": {
     "value": 9,
     "classification": "Extreme fear",
-    "updateTime": "2026-11-28T19:53:10.049Z"
+    "updateTime": "2026-11-29T00:38:10.024Z"
   },
   "global": {
-    "totalMarketCap": 2037417558763.7732,
-    "totalMarketCapChange24h": -1.02247148,
-    "totalVolume24h": 41693077686.85,
-    "btcDominance": 58.54216554,
-    "ethDominance": 9.872245133145,
+    "totalMarketCap": 2033770223456.3718,
+    "totalMarketCapChange24h": -1.16991748,
+    "totalVolume24h": 40577938013.2,
+    "btcDominance": 58.510494635591,
+    "ethDominance": 9.858719655671,
     "activeCryptocurrencies": 7819
   },
   "snapshot": {
